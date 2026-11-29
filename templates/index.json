@@ -644,6 +644,50 @@
         "padding_bottom": 24
       }
     },
+    "df9a36ac-a15c-4520-aa00-0ca01724263e": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_LKcmt4": {
+          "type": "heading",
+          "settings": {
+            "heading": "Nutritional supplement formulas for gut health, immune support, and women's health",
+            "heading_size": "h2",
+            "heading_tag": "h1"
+          }
+        },
+        "template--14846181113937__df9a36ac-a15c-4520-aa00-0ca01724263e-1686678703f249de38-2": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "button_label": "SHOP NUTRITIONAL PRODUCTS",
+            "button_link": "shopify://collections/our-products",
+            "button_size": "medium",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_LKcmt4",
+        "template--14846181113937__df9a36ac-a15c-4520-aa00-0ca01724263e-1686678703f249de38-2"
+      ],
+      "settings": {
+        "text_alignment": "center",
+        "mobile_text_alignment": "center",
+        "horizontal_content": false,
+        "page_width": "default",
+        "show_divider": false,
+        "use_custom_colors": false,
+        "colors_button_label": "#ffffff",
+        "colors_button_background": "#1a1b18",
+        "colors_heading": "#262625",
+        "colors_text": "#212326",
+        "colors_background": "#ffffff",
+        "gradient_background": "",
+        "section_background": "",
+        "padding_top": 0,
+        "padding_bottom": 32
+      }
+    },
     "rich_text_C6xBEG": {
       "type": "rich-text",
       "blocks": {
@@ -880,41 +924,6 @@
         "section_background": "",
         "padding_top": 40,
         "padding_bottom": 40
-      }
-    },
-    "df9a36ac-a15c-4520-aa00-0ca01724263e": {
-      "type": "rich-text",
-      "blocks": {
-        "template--14846181113937__df9a36ac-a15c-4520-aa00-0ca01724263e-1686678703f249de38-2": {
-          "type": "button",
-          "settings": {
-            "button_label": "SHOP NUTRITIONAL PRODUCTS",
-            "button_link": "shopify://collections/our-products",
-            "button_size": "medium",
-            "button_style_secondary": false
-          }
-        }
-      },
-      "block_order": [
-        "template--14846181113937__df9a36ac-a15c-4520-aa00-0ca01724263e-1686678703f249de38-2"
-      ],
-      "disabled": true,
-      "settings": {
-        "text_alignment": "center",
-        "mobile_text_alignment": "center",
-        "horizontal_content": false,
-        "page_width": "default",
-        "show_divider": false,
-        "use_custom_colors": false,
-        "colors_button_label": "#ffffff",
-        "colors_button_background": "#1a1b18",
-        "colors_heading": "#262625",
-        "colors_text": "#212326",
-        "colors_background": "#ffffff",
-        "gradient_background": "",
-        "section_background": "",
-        "padding_top": 0,
-        "padding_bottom": 32
       }
     },
     "guarantees": {
@@ -1645,10 +1654,10 @@
     "countdown_timer_8DrLfK",
     "countdown_timer_J8Nqhj",
     "scrolling_promotion_drxaKE",
+    "df9a36ac-a15c-4520-aa00-0ca01724263e",
     "rich_text_C6xBEG",
     "featured_collection_tabs_8L8Dip",
     "rich-text-0",
-    "df9a36ac-a15c-4520-aa00-0ca01724263e",
     "guarantees",
     "d692d29b-8bcf-4979-8404-484b53ad1875",
     "gallery",
