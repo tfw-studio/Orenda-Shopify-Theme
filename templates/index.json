@@ -1209,7 +1209,7 @@
         "button_h36PhF": {
           "type": "button",
           "settings": {
-            "button_label": "GET STARTED",
+            "button_label": "Get Started",
             "button_link": "shopify://collections/nutritional-supplements",
             "button_size": "medium",
             "button_style_secondary": false
