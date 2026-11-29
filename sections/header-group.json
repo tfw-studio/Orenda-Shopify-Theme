@@ -71,6 +71,7 @@
         "announcement_E3yPqA",
         "e312a1c2-5c25-4426-a2cf-7a3fb08e8971"
       ],
+      "disabled": true,
       "settings": {
         "only_homepage": true,
         "layout": "carousel",
