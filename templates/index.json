@@ -898,6 +898,7 @@
       "block_order": [
         "template--14846181113937__df9a36ac-a15c-4520-aa00-0ca01724263e-1686678703f249de38-2"
       ],
+      "disabled": true,
       "settings": {
         "text_alignment": "center",
         "mobile_text_alignment": "center",
