@@ -846,13 +846,23 @@
             "heading_size": "h2",
             "heading_tag": "h2"
           }
+        },
+        "button_zbA9LN": {
+          "type": "button",
+          "settings": {
+            "button_label": "Shop Nutritional Products",
+            "button_link": "shopify://collections/our-products",
+            "button_size": "medium",
+            "button_style_secondary": false
+          }
         }
       },
       "block_order": [
         "text_9Gqk3r",
         "text_zek4PK",
         "heading",
-        "cd36a05b-8cc4-49d6-9133-a47505be1a86"
+        "cd36a05b-8cc4-49d6-9133-a47505be1a86",
+        "button_zbA9LN"
       ],
       "settings": {
         "text_alignment": "center",
