@@ -654,21 +654,10 @@
             "heading_size": "h2",
             "heading_tag": "h1"
           }
-        },
-        "template--14846181113937__df9a36ac-a15c-4520-aa00-0ca01724263e-1686678703f249de38-2": {
-          "type": "button",
-          "disabled": true,
-          "settings": {
-            "button_label": "SHOP NUTRITIONAL PRODUCTS",
-            "button_link": "shopify://collections/our-products",
-            "button_size": "medium",
-            "button_style_secondary": false
-          }
         }
       },
       "block_order": [
-        "heading_LKcmt4",
-        "template--14846181113937__df9a36ac-a15c-4520-aa00-0ca01724263e-1686678703f249de38-2"
+        "heading_LKcmt4"
       ],
       "settings": {
         "text_alignment": "center",
@@ -684,8 +673,8 @@
         "colors_background": "#ffffff",
         "gradient_background": "",
         "section_background": "",
-        "padding_top": 0,
-        "padding_bottom": 32
+        "padding_top": 12,
+        "padding_bottom": 12
       }
     },
     "rich_text_C6xBEG": {
@@ -736,7 +725,7 @@
         "colors_background": "#ffffff",
         "gradient_background": "",
         "section_background": "",
-        "padding_top": 24,
+        "padding_top": 12,
         "padding_bottom": 0
       }
     },
