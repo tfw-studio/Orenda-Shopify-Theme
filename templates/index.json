@@ -640,8 +640,8 @@
         "colors_text": "#1a1b18",
         "colors_background": "#fcfcfc",
         "gradient_background": "",
-        "padding_top": 24,
-        "padding_bottom": 24
+        "padding_top": 32,
+        "padding_bottom": 32
       }
     },
     "df9a36ac-a15c-4520-aa00-0ca01724263e": {
@@ -673,8 +673,8 @@
         "colors_background": "#ffffff",
         "gradient_background": "",
         "section_background": "",
-        "padding_top": 12,
-        "padding_bottom": 12
+        "padding_top": 0,
+        "padding_bottom": 8
       }
     },
     "rich_text_C6xBEG": {
@@ -725,8 +725,8 @@
         "colors_background": "#ffffff",
         "gradient_background": "",
         "section_background": "",
-        "padding_top": 12,
-        "padding_bottom": 0
+        "padding_top": 8,
+        "padding_bottom": 8
       }
     },
     "featured_collection_tabs_8L8Dip": {
@@ -911,8 +911,8 @@
         "colors_background": "#ffffff",
         "gradient_background": "",
         "section_background": "",
-        "padding_top": 40,
-        "padding_bottom": 40
+        "padding_top": 32,
+        "padding_bottom": 32
       }
     },
     "guarantees": {
