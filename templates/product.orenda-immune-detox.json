@@ -12,7 +12,7 @@
     "empty-space": {
       "type": "empty-space",
       "settings": {
-        "desktop_height": 36,
+        "desktop_height": 16,
         "mobile_height": 16
       }
     },
@@ -263,7 +263,7 @@
         "show_mobile_thumbnails": false,
         "rc_custom_text": "<strong>Subscription Benefits gg</strong><br>✔︎ Delivered Monthly - 'no empties' promise<br>\n✔︎ Cancel, Pause, Delay, or Change Anytime, Hassle-Free<br>\n✔︎ No Surprises (We'll send you pre-shipment reminders)",
         "padding_top": 0,
-        "padding_bottom": 44
+        "padding_bottom": 32
       }
     },
     "multicolumn_hMeUKc": {
@@ -405,8 +405,8 @@
         "heading_tag": "h2",
         "subheading": "Our Highest Quality Commitment",
         "description": "Clean formulations backed by third-party testing. Recommended by healthcare providers in our community who also offer Orenda formulas to their clients.",
-        "padding_top": 36,
-        "padding_bottom": 40
+        "padding_top": 0,
+        "padding_bottom": 32
       }
     },
     "collapsible-content": {
@@ -542,11 +542,11 @@
         "narrow": true,
         "show_divider": true,
         "heading": "Frequently Asked Questions",
-        "heading_size": "h3",
+        "heading_size": "h2",
         "heading_alignment": "center",
         "heading_tag": "h2",
-        "padding_top": 52,
-        "padding_bottom": 24
+        "padding_top": 0,
+        "padding_bottom": 32
       }
     },
     "85abdddf-a94c-47a0-a16c-dd30904eed66": {
@@ -611,8 +611,8 @@
         "columns_mobile": "1",
         "swipe_on_mobile": false,
         "mobile_image_height": 160,
-        "padding_top": 36,
-        "padding_bottom": 0
+        "padding_top": 0,
+        "padding_bottom": 32
       }
     },
     "4206f4e5-3db7-4377-bf2f-6ccfb4326b9a": {
@@ -624,6 +624,7 @@
       "blocks": {
         "c1abd498-b1f4-4456-96d7-a74a9006e156": {
           "type": "shopify://apps/rebuy-personalization-engine/blocks/rebuy-widget/a26ae9b9-933b-40bf-bbc6-bf1220bbc4dc",
+          "disabled": true,
           "settings": {
             "enabled": true,
             "id": "63144",
