@@ -12,7 +12,7 @@
     "empty-space": {
       "type": "empty-space",
       "settings": {
-        "desktop_height": 36,
+        "desktop_height": 16,
         "mobile_height": 16
       }
     },
@@ -238,7 +238,7 @@
         "show_mobile_thumbnails": false,
         "rc_custom_text": "<strong>Subscription Benefits </strong><br>✔︎ Delivered Monthly - 'no empties' promise<br>\n✔︎ Consistent daily use is where the difference is felt - monthly delivery makes that easy<br>\n✔︎ Cancel, Pause, Delay, or Change Anytime, Hassle-Free<br>\n✔︎ No Surprises (We'll send you pre-shipment reminders)",
         "padding_top": 0,
-        "padding_bottom": 44
+        "padding_bottom": 32
       }
     },
     "8ec935eb-935e-42be-8ee7-0d747ab3d6ff": {
@@ -305,8 +305,8 @@
         "heading_tag": "h2",
         "subheading": "Our Highest Quality Commitment",
         "description": "Clean formulations backed by third-party testing. Recommended by healthcare providers in our community who also offer Orenda formulas to their clients.",
-        "padding_top": 24,
-        "padding_bottom": 40
+        "padding_top": 0,
+        "padding_bottom": 32
       }
     },
     "collapsible-content": {
@@ -417,8 +417,8 @@
         "heading_size": "h3",
         "heading_alignment": "center",
         "heading_tag": "h2",
-        "padding_top": 52,
-        "padding_bottom": 24
+        "padding_top": 0,
+        "padding_bottom": 32
       }
     },
     "85abdddf-a94c-47a0-a16c-dd30904eed66": {
@@ -497,8 +497,8 @@
         "columns_mobile": "1",
         "swipe_on_mobile": false,
         "mobile_image_height": 160,
-        "padding_top": 36,
-        "padding_bottom": 36
+        "padding_top": 0,
+        "padding_bottom": 32
       }
     },
     "4206f4e5-3db7-4377-bf2f-6ccfb4326b9a": {
@@ -574,8 +574,8 @@
       "settings": {
         "include_margins": true,
         "show_divider": false,
-        "padding_top": 24,
-        "padding_bottom": 24
+        "padding_top": 0,
+        "padding_bottom": 16
       }
     },
     "824c0f41-91e4-4ac9-93d5-ed7184159b96": {
