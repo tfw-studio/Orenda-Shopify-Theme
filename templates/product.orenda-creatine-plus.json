@@ -12,7 +12,7 @@
     "empty-space": {
       "type": "empty-space",
       "settings": {
-        "desktop_height": 36,
+        "desktop_height": 16,
         "mobile_height": 16
       }
     },
