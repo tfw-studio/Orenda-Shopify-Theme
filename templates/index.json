@@ -981,8 +981,8 @@
         "colors_background": "#fafafa",
         "gradient_background": "",
         "section_background": "#fafafa",
-        "padding_top": 36,
-        "padding_bottom": 36
+        "padding_top": 0,
+        "padding_bottom": 32
       }
     },
     "d692d29b-8bcf-4979-8404-484b53ad1875": {
@@ -1038,7 +1038,7 @@
         "subheading": "Naturally Free From:",
         "description": "Clean formulations backed by third-party testing.",
         "padding_top": 0,
-        "padding_bottom": 40
+        "padding_bottom": 32
       }
     },
     "gallery": {
@@ -1121,8 +1121,8 @@
         "columns_mobile": "1",
         "swipe_on_mobile": true,
         "mobile_image_height": 210,
-        "padding_top": 40,
-        "padding_bottom": 20
+        "padding_top": 0,
+        "padding_bottom": 32
       }
     },
     "rich-text-1": {
@@ -1232,8 +1232,8 @@
         "colors_background": "#fafafa",
         "gradient_background": "",
         "section_background": "#fafafa",
-        "padding_top": 20,
-        "padding_bottom": 40
+        "padding_top": 0,
+        "padding_bottom": 32
       }
     },
     "image-with-text-0": {
@@ -1280,8 +1280,8 @@
         "colors_text": "#212326",
         "colors_background": "#ffffff",
         "gradient_background": "",
-        "padding_top": 36,
-        "padding_bottom": 24
+        "padding_top": 0,
+        "padding_bottom": 32
       }
     },
     "3b250a49-6923-45b8-9884-1ce927d69957": {
@@ -1337,7 +1337,7 @@
         "gradient_background": "",
         "section_background": "#fafafa",
         "padding_top": 0,
-        "padding_bottom": 48
+        "padding_bottom": 32
       }
     },
     "e93603e3-d93f-4139-9171-042c028dda0d": {
@@ -1419,8 +1419,8 @@
         "colors_background": "#ffffff",
         "gradient_background": "",
         "section_background": "",
-        "padding_top": 40,
-        "padding_bottom": 0
+        "padding_top": 0,
+        "padding_bottom": 8
       }
     },
     "175580905480bf6fe1": {
@@ -1503,8 +1503,8 @@
         "colors_background": "#ffffff",
         "gradient_background": "",
         "section_background": "",
-        "padding_top": 32,
-        "padding_bottom": 52
+        "padding_top": 0,
+        "padding_bottom": 32
       }
     },
     "fcbecca6-2995-4dab-9dd0-7f1a59bd1fc1": {
@@ -1530,7 +1530,7 @@
         "a9df8e3f-2fac-46f8-bc99-ee93601d41f7": {
           "type": "text",
           "settings": {
-            "text": "<p><strong>Your wellness routine, simplified. The right products delivered on your schedule, at a price that makes staying consistent easy. </strong></p><p>20% off every order, automatically. </p><p>Monthly delivery so you never run out, our \"no empties\" promise. </p><p>Control your own delivery date with every order. </p><p>Skip, pause, or cancel anytime. No hassle, no questions.</p><p><strong>We give you a heads up</strong>. A friendly reminder email arrives five days before every order processes giving you time to add products, skip a month, pause, or make any changes before anything ships. No surprises ever.</p>",
+            "text": "<p><strong>Your wellness routine, simplified. The right products delivered on your schedule, at a price that makes staying consistent easy.&nbsp;</strong></p><p>20% off every order, automatically.&nbsp;</p><p>Monthly delivery so you never run out, our \"no empties\" promise.&nbsp;</p><p>Control your own delivery date with every order.&nbsp;</p><p>Skip, pause, or cancel anytime. No hassle, no questions.</p><p><strong>We give you a heads up</strong>. A friendly reminder email arrives five days before every order processes giving you time to add products, skip a month, pause, or make any changes before anything ships. No surprises ever.</p>",
             "text_size": "typeset",
             "secondary_color": false
           }
@@ -1573,8 +1573,8 @@
         "colors_text": "#212326",
         "colors_background": "#ffffff",
         "gradient_background": "",
-        "padding_top": 40,
-        "padding_bottom": 0
+        "padding_top": 0,
+        "padding_bottom": 32
       }
     },
     "guarantees_VdPFPn": {
@@ -1631,8 +1631,8 @@
         "colors_background": "#ffffff",
         "gradient_background": "",
         "section_background": "",
-        "padding_top": 36,
-        "padding_bottom": 36
+        "padding_top": 0,
+        "padding_bottom": 32
       }
     }
   },
