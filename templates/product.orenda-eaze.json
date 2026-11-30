@@ -560,6 +560,7 @@
       "blocks": {
         "a0f16f95-4a98-4de6-8fb7-f2635805066b": {
           "type": "shopify://apps/rebuy-personalization-engine/blocks/rebuy-widget/a26ae9b9-933b-40bf-bbc6-bf1220bbc4dc",
+          "disabled": true,
           "settings": {
             "enabled": true,
             "id": "63144",
