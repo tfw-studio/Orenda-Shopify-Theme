@@ -414,7 +414,7 @@
         "narrow": true,
         "show_divider": true,
         "heading": "Frequently Asked Questions",
-        "heading_size": "h3",
+        "heading_size": "h2",
         "heading_alignment": "center",
         "heading_tag": "h2",
         "padding_top": 0,
