@@ -1,3 +1,12 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "sections": {
     "6bf299cc-deb9-45c5-b7df-cce5b7952295": {
@@ -16,7 +25,7 @@
           "type": "text",
           "disabled": true,
           "settings": {
-            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.<\/p>",
+            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
             "text_size": "typeset2",
             "secondary_color": false
           }
@@ -38,7 +47,7 @@
         "template--14869665153105__6bf299cc-deb9-45c5-b7df-cce5b7952295-168738289833ed6d60-2"
       ],
       "settings": {
-        "image_2": "shopify:\/\/shop_images\/20210424_Orenda_1008_copy.jpg",
+        "image_2": "shopify://shop_images/20210424_Orenda_1008_copy.jpg",
         "image_position": "center center",
         "text_box_position": "top-center",
         "text_alignment": "center",
@@ -55,8 +64,8 @@
         "colors_text": "#ffffff",
         "colors_overlay": "#000000",
         "colors_overlay_opacity": 0,
-        "padding_top": 36,
-        "padding_bottom": 36
+        "padding_top": 8,
+        "padding_bottom": 16
       }
     },
     "b6f4bc34-e3af-4621-8266-45cb00992b11": {
@@ -73,7 +82,7 @@
         "template--14869665153105__b6f4bc34-e3af-4621-8266-45cb00992b11-1687383196f5540d12-1": {
           "type": "text",
           "settings": {
-            "text": "<p>Most gut health products address one part of a complex system. Orenda approaches it differently.<\/p><p>Orenda Eaze® brings together six gut health essentials in one daily capsule — probiotics, prebiotics, postbiotic activity, serrapeptase, and digestive enzymes — including 10 probiotic strains with triple acid-resistant endospores that survive the digestive process and colonize where they're needed most.* For daily digestive support that covers the whole system rather than one piece of it, Eaze® is where that foundation begins.<\/p><p>Orenda Clean® complements that foundation from a different angle, supporting natural detoxification and digestive comfort through 18 carefully selected ingredients.* Because gut health and detoxification are more closely connected than most people realize.<\/p>",
+            "text": "<p>Most gut health products address one part of a complex system. Orenda approaches it differently.</p><p>Orenda Eaze® brings together six gut health essentials in one daily capsule — probiotics, prebiotics, postbiotic activity, serrapeptase, and digestive enzymes — including 10 probiotic strains with triple acid-resistant endospores that survive the digestive process and colonize where they're needed most.* For daily digestive support that covers the whole system rather than one piece of it, Eaze® is where that foundation begins.</p><p>Orenda Clean® complements that foundation from a different angle, supporting natural detoxification and digestive comfort through 18 carefully selected ingredients.* Because gut health and detoxification are more closely connected than most people realize.</p>",
             "text_size": "typeset",
             "secondary_color": false
           }
@@ -108,8 +117,8 @@
         "colors_background": "#ffffff",
         "gradient_background": "",
         "section_background": "",
-        "padding_top": 48,
-        "padding_bottom": 36
+        "padding_top": 8,
+        "padding_bottom": 16
       }
     },
     "banner": {
@@ -153,7 +162,7 @@
           "type": "promo_card",
           "settings": {
             "insert_after": 2,
-            "bg_image": "shopify:\/\/shop_images\/1_ef1e2c29-e23d-46e4-b326-215efe4a4172.png",
+            "bg_image": "shopify://shop_images/1_ef1e2c29-e23d-46e4-b326-215efe4a4172.png",
             "overlay_enable": false,
             "overlay_color": "#00000059",
             "text_color": "#ffffff",
@@ -161,7 +170,7 @@
             "top_text": "Digestive and systemic enzymes, probiotics, and prebiotics",
             "bottom_text": "Say hello to a happier gut with Orenda Eaze®.",
             "button_label": "Shop Now",
-            "button_link": "shopify:\/\/products\/orenda-eaze"
+            "button_link": "shopify://products/orenda-eaze"
           }
         }
       },
@@ -191,12 +200,12 @@
         "enable_quick_view": false,
         "enable_color_swatches": true,
         "enable_countdown": true,
-        "padding_top": 36,
-        "padding_bottom": 36,
+        "padding_top": 8,
+        "padding_bottom": 16,
         "enable_promo_strip": true,
         "promo_badge_text": "20%",
         "promo_heading": "off today — and every future delivery.",
-        "promo_body": "<p>Subscribe to save <strong>20%<\/strong> at checkout and <strong>ALL <\/strong>your future orders with your active subscription – zero commitment.<\/p>",
+        "promo_body": "<p>Subscribe to save <strong>20%</strong> at checkout and <strong>ALL </strong>your future orders with your active subscription – zero commitment.</p>",
         "promo_bg": "#fafafa",
         "promo_border": "#a5cf5b",
         "promo_badge_bg": "#cfea67",
