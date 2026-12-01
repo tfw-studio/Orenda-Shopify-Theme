@@ -1,3 +1,12 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "sections": {
     "6bf299cc-deb9-45c5-b7df-cce5b7952295": {
@@ -16,7 +25,7 @@
           "type": "text",
           "disabled": true,
           "settings": {
-            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.<\/p>",
+            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
             "text_size": "typeset2",
             "secondary_color": false
           }
@@ -38,7 +47,7 @@
         "template--14869665153105__6bf299cc-deb9-45c5-b7df-cce5b7952295-168738289833ed6d60-2"
       ],
       "settings": {
-        "image": "shopify:\/\/shop_images\/DetoxCleanse_Woman_wProducts_Vr2.png",
+        "image": "shopify://shop_images/DetoxCleanse_Woman_wProducts_Vr2.png",
         "image_position": "bottom center",
         "text_box_position": "top-center",
         "text_alignment": "center",
@@ -55,8 +64,8 @@
         "colors_text": "#ffffff",
         "colors_overlay": "#000000",
         "colors_overlay_opacity": 0,
-        "padding_top": 36,
-        "padding_bottom": 36
+        "padding_top": 8,
+        "padding_bottom": 8
       }
     },
     "b6f4bc34-e3af-4621-8266-45cb00992b11": {
@@ -73,7 +82,7 @@
         "template--14869665153105__b6f4bc34-e3af-4621-8266-45cb00992b11-1687383196f5540d12-1": {
           "type": "text",
           "settings": {
-            "text": "<p>The body detoxifies naturally, but daily exposure to environmental toxins, processed foods, and metabolic waste can place more demand on those pathways than the body can easily manage on its own. A focused period of nutritional support and mindful eating can provide those natural systems with the conditions they need to function more effectively.*<\/p><p>The Orenda Detox Cleanse programs are not juice cleanses or restrictive protocols. They are guided, flexible programs, supported by a comprehensive guide, grocery list, recipe suggestions, and recommendations, designed to help each person create a plant-forward reset that works for their own lifestyle and needs.<\/p><p>The 10-Day Cleanse is where most people start, a focused window of dedicated nutritional support for the liver's natural detoxification pathways and digestive comfort, paired with plant-forward eating guidance.* The 30-Day Cleanse offers a more flexible approach over a longer period, adding back in more lean proteins if wanted, the same nutritional support with more room to make it your own.*<\/p><p>Both programs are built around the same conviction: real detoxification means supporting the body's natural processes with the right nutritional foundation, not restriction, not deprivation, and nothing extreme.<\/p>",
+            "text": "<p>The body detoxifies naturally, but daily exposure to environmental toxins, processed foods, and metabolic waste can place more demand on those pathways than the body can easily manage on its own. A focused period of nutritional support and mindful eating can provide those natural systems with the conditions they need to function more effectively.*</p><p>The Orenda Detox Cleanse programs are not juice cleanses or restrictive protocols. They are guided, flexible programs, supported by a comprehensive guide, grocery list, recipe suggestions, and recommendations, designed to help each person create a plant-forward reset that works for their own lifestyle and needs.</p><p>The 10-Day Cleanse is where most people start, a focused window of dedicated nutritional support for the liver's natural detoxification pathways and digestive comfort, paired with plant-forward eating guidance.* The 30-Day Cleanse offers a more flexible approach over a longer period, adding back in more lean proteins if wanted, the same nutritional support with more room to make it your own.*</p><p>Both programs are built around the same conviction: real detoxification means supporting the body's natural processes with the right nutritional foundation, not restriction, not deprivation, and nothing extreme.</p>",
             "text_size": "typeset2",
             "secondary_color": false
           }
@@ -108,8 +117,8 @@
         "colors_background": "#ffffff",
         "gradient_background": "",
         "section_background": "",
-        "padding_top": 24,
-        "padding_bottom": 36
+        "padding_top": 8,
+        "padding_bottom": 16
       }
     },
     "banner": {
@@ -171,12 +180,12 @@
         "enable_quick_view": false,
         "enable_color_swatches": true,
         "enable_countdown": true,
-        "padding_top": 36,
-        "padding_bottom": 36,
+        "padding_top": 16,
+        "padding_bottom": 16,
         "enable_promo_strip": true,
         "promo_badge_text": "20%",
         "promo_heading": "off today — and every future delivery.",
-        "promo_body": "<p>Subscribe to save 20% at checkout and ALL your future orders with your active subscription – zero commitment.<\/p>",
+        "promo_body": "<p>Subscribe to save 20% at checkout and ALL your future orders with your active subscription – zero commitment.</p>",
         "promo_bg": "#fafafa",
         "promo_border": "#a5cf5b",
         "promo_badge_bg": "#cfea67",
