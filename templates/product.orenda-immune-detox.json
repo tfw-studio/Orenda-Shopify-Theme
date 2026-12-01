@@ -612,7 +612,7 @@
         "swipe_on_mobile": false,
         "mobile_image_height": 160,
         "padding_top": 16,
-        "padding_bottom": 16
+        "padding_bottom": 0
       }
     },
     "4206f4e5-3db7-4377-bf2f-6ccfb4326b9a": {
