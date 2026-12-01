@@ -405,8 +405,8 @@
         "heading_tag": "h2",
         "subheading": "Our Highest Quality Commitment",
         "description": "Clean formulations backed by third-party testing. Recommended by healthcare providers in our community who also offer Orenda formulas to their clients.",
-        "padding_top": 0,
-        "padding_bottom": 32
+        "padding_top": 8,
+        "padding_bottom": 24
       }
     },
     "collapsible-content": {
@@ -545,8 +545,8 @@
         "heading_size": "h2",
         "heading_alignment": "center",
         "heading_tag": "h2",
-        "padding_top": 0,
-        "padding_bottom": 32
+        "padding_top": 8,
+        "padding_bottom": 16
       }
     },
     "85abdddf-a94c-47a0-a16c-dd30904eed66": {
@@ -611,8 +611,8 @@
         "columns_mobile": "1",
         "swipe_on_mobile": false,
         "mobile_image_height": 160,
-        "padding_top": 0,
-        "padding_bottom": 32
+        "padding_top": 16,
+        "padding_bottom": 16
       }
     },
     "4206f4e5-3db7-4377-bf2f-6ccfb4326b9a": {
