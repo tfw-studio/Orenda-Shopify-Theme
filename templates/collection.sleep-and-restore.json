@@ -1,3 +1,12 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "sections": {
     "6bf299cc-deb9-45c5-b7df-cce5b7952295": {
@@ -16,7 +25,7 @@
           "type": "text",
           "disabled": true,
           "settings": {
-            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.<\/p>",
+            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
             "text_size": "typeset2",
             "secondary_color": false
           }
@@ -72,7 +81,7 @@
         "template--14869665153105__b6f4bc34-e3af-4621-8266-45cb00992b11-1687383196f5540d12-1": {
           "type": "text",
           "settings": {
-            "text": "<p>Recovery happens while you rest. The quality of that overnight restoration, how well the body repairs, rebalances, and prepares for the next day, depends on more than just hours of sleep. It depends on the systems working quietly in the background while you do.<\/p><p>This collection was built around that conviction. Orenda O-Tropin® supports pituitary function and the body's natural overnight recovery processes, delivered through a liposomal oral spray refined over 20 years.* Orenda Immune + Detox® supports daily detoxification and immune coordination, because a body managing a high toxic burden recovers less effectively, day or night.* The Awaken Bundle brings both together for those ready to address recovery from both angles at once.*<\/p><p>Each of these products works best taken consistently, not as a reactive solution, but as a daily foundation that supports what the body is already trying to do every night.<\/p>",
+            "text": "<p>Recovery happens while you rest. The quality of that overnight restoration, how well the body repairs, rebalances, and prepares for the next day, depends on more than just hours of sleep. It depends on the systems working quietly in the background while you do.</p><p>This collection was built around that conviction. Orenda O-Tropin® supports pituitary function and the body's natural overnight recovery processes, delivered through a liposomal oral spray refined over 20 years.* Orenda Immune + Detox® supports daily detoxification and immune coordination, because a body managing a high toxic burden recovers less effectively, day or night.* The Awaken Bundle brings both together for those ready to address recovery from both angles at once.*</p><p>Each of these products works best taken consistently, not as a reactive solution, but as a daily foundation that supports what the body is already trying to do every night.</p>",
             "text_size": "typeset2",
             "secondary_color": false
           }
@@ -107,8 +116,8 @@
         "colors_background": "#ffffff",
         "gradient_background": "",
         "section_background": "",
-        "padding_top": 24,
-        "padding_bottom": 36
+        "padding_top": 8,
+        "padding_bottom": 16
       }
     },
     "banner": {
@@ -170,12 +179,12 @@
         "enable_quick_view": false,
         "enable_color_swatches": true,
         "enable_countdown": true,
-        "padding_top": 36,
-        "padding_bottom": 36,
+        "padding_top": 16,
+        "padding_bottom": 16,
         "enable_promo_strip": true,
         "promo_badge_text": "20%",
         "promo_heading": "off today — and every future delivery.",
-        "promo_body": "<p>Subscribe to save 20% at checkout and ALL your future orders with your active subscription – zero commitment.<\/p>",
+        "promo_body": "<p>Subscribe to save 20% at checkout and ALL your future orders with your active subscription – zero commitment.</p>",
         "promo_bg": "#fafafa",
         "promo_border": "#a5cf5b",
         "promo_badge_bg": "#cfea67",
