@@ -340,8 +340,8 @@
         "heading_tag": "h2",
         "subheading": "Our Highest Quality Commitment",
         "description": "Clean formulations backed by third-party testing. Recommended by healthcare providers in our community who also offer Orenda formulas to their clients.",
-        "padding_top": 0,
-        "padding_bottom": 32
+        "padding_top": 8,
+        "padding_bottom": 16
       }
     },
     "collapsible-content": {
@@ -504,8 +504,8 @@
         "heading_size": "h2",
         "heading_alignment": "center",
         "heading_tag": "h2",
-        "padding_top": 0,
-        "padding_bottom": 32
+        "padding_top": 16,
+        "padding_bottom": 16
       }
     },
     "multicolumn_gLWKVm": {
@@ -604,7 +604,7 @@
         "heading_alignment": "left",
         "heading_tag": "h2",
         "mobile_text_alignment": "left",
-        "padding_top": 0,
+        "padding_top": 16,
         "padding_bottom": 16
       }
     },
@@ -705,7 +705,7 @@
         "heading_tag": "h2",
         "mobile_text_alignment": "left",
         "padding_top": 0,
-        "padding_bottom": 32
+        "padding_bottom": 16
       }
     },
     "85abdddf-a94c-47a0-a16c-dd30904eed66": {
@@ -848,6 +848,7 @@
       "blocks": {
         "a0f16f95-4a98-4de6-8fb7-f2635805066b": {
           "type": "shopify://apps/rebuy-personalization-engine/blocks/rebuy-widget/a26ae9b9-933b-40bf-bbc6-bf1220bbc4dc",
+          "disabled": true,
           "settings": {
             "enabled": true,
             "id": "63144",
