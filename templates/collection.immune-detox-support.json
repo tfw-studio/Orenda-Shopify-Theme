@@ -180,7 +180,7 @@
         "enable_quick_view": false,
         "enable_color_swatches": true,
         "enable_countdown": true,
-        "padding_top": 16,
+        "padding_top": 8,
         "padding_bottom": 8,
         "enable_promo_strip": true,
         "promo_badge_text": "20%",
