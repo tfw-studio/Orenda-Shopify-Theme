@@ -1281,7 +1281,7 @@
         "colors_background": "#ffffff",
         "gradient_background": "",
         "padding_top": 0,
-        "padding_bottom": 32
+        "padding_bottom": 0
       }
     },
     "3b250a49-6923-45b8-9884-1ce927d69957": {
@@ -1337,7 +1337,7 @@
         "gradient_background": "",
         "section_background": "#fafafa",
         "padding_top": 0,
-        "padding_bottom": 32
+        "padding_bottom": 24
       }
     },
     "e93603e3-d93f-4139-9171-042c028dda0d": {
@@ -1419,7 +1419,7 @@
         "colors_background": "#ffffff",
         "gradient_background": "",
         "section_background": "",
-        "padding_top": 0,
+        "padding_top": 8,
         "padding_bottom": 8
       }
     },
