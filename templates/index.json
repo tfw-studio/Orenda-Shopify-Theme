@@ -912,7 +912,7 @@
         "gradient_background": "",
         "section_background": "",
         "padding_top": 32,
-        "padding_bottom": 32
+        "padding_bottom": 24
       }
     },
     "guarantees": {
@@ -981,8 +981,8 @@
         "colors_background": "#fafafa",
         "gradient_background": "",
         "section_background": "#fafafa",
-        "padding_top": 0,
-        "padding_bottom": 32
+        "padding_top": 8,
+        "padding_bottom": 24
       }
     },
     "d692d29b-8bcf-4979-8404-484b53ad1875": {
@@ -1037,7 +1037,7 @@
         "heading_tag": "h2",
         "subheading": "Naturally Free From:",
         "description": "Clean formulations backed by third-party testing.",
-        "padding_top": 0,
+        "padding_top": 8,
         "padding_bottom": 32
       }
     },
@@ -1121,8 +1121,8 @@
         "columns_mobile": "1",
         "swipe_on_mobile": true,
         "mobile_image_height": 210,
-        "padding_top": 0,
-        "padding_bottom": 32
+        "padding_top": 8,
+        "padding_bottom": 24
       }
     },
     "rich-text-1": {
