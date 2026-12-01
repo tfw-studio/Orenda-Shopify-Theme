@@ -1,3 +1,12 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "sections": {
     "6bf299cc-deb9-45c5-b7df-cce5b7952295": {
@@ -16,7 +25,7 @@
           "type": "text",
           "disabled": true,
           "settings": {
-            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.<\/p>",
+            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
             "text_size": "typeset2",
             "secondary_color": false
           }
@@ -38,7 +47,7 @@
         "template--14869665153105__6bf299cc-deb9-45c5-b7df-cce5b7952295-168738289833ed6d60-2"
       ],
       "settings": {
-        "image": "shopify:\/\/shop_images\/IMMUNE_DETOX_SUPPORT.png",
+        "image": "shopify://shop_images/IMMUNE_DETOX_SUPPORT.png",
         "image_position": "center center",
         "text_box_position": "top-center",
         "text_alignment": "center",
@@ -55,8 +64,8 @@
         "colors_text": "#ffffff",
         "colors_overlay": "#000000",
         "colors_overlay_opacity": 0,
-        "padding_top": 36,
-        "padding_bottom": 36
+        "padding_top": 8,
+        "padding_bottom": 8
       }
     },
     "b6f4bc34-e3af-4621-8266-45cb00992b11": {
@@ -73,7 +82,7 @@
         "template--14869665153105__b6f4bc34-e3af-4621-8266-45cb00992b11-1687383196f5540d12-1": {
           "type": "text",
           "settings": {
-            "text": "<p>The immune system doesn't struggle in isolation. Environmental toxins, hormonal burden, and the body's daily accumulation of metabolic waste all place demands on immune function before anything else comes along. Supporting immunity means addressing what undermines it, not just fueling the defenses.<\/p><p>Orenda Immune + Detox® is the hero of this collection, an immune formula that combines plasmacytoid dendritic cell support through IMMUSE® LC-Plasma postbiotic with dedicated daily detoxification support through calcium d-glucarate and glucuronidation.* Two decades of clinical conviction in two capsules daily.<\/p><p>Orenda Clean® approaches the same picture from a different angle: a daily detox drink that supports natural cleansing, liver support, and digestive comfort with 18 ingredients, including serrapeptase, milk thistle, ashwagandha, and aronia berry.*<\/p><p>The Awaken Bundle brings Orenda Immune + Detox® and O-Tropin® together because the neuroendocrine system and the immune system are more closely connected than most approaches acknowledge. When recovery improves, immune function improves with it.*<\/p>",
+            "text": "<p>The immune system doesn't struggle in isolation. Environmental toxins, hormonal burden, and the body's daily accumulation of metabolic waste all place demands on immune function before anything else comes along. Supporting immunity means addressing what undermines it, not just fueling the defenses.</p><p>Orenda Immune + Detox® is the hero of this collection, an immune formula that combines plasmacytoid dendritic cell support through IMMUSE® LC-Plasma postbiotic with dedicated daily detoxification support through calcium d-glucarate and glucuronidation.* Two decades of clinical conviction in two capsules daily.</p><p>Orenda Clean® approaches the same picture from a different angle: a daily detox drink that supports natural cleansing, liver support, and digestive comfort with 18 ingredients, including serrapeptase, milk thistle, ashwagandha, and aronia berry.*</p><p>The Awaken Bundle brings Orenda Immune + Detox® and O-Tropin® together because the neuroendocrine system and the immune system are more closely connected than most approaches acknowledge. When recovery improves, immune function improves with it.*</p>",
             "text_size": "typeset2",
             "secondary_color": false
           }
@@ -108,8 +117,8 @@
         "colors_background": "#ffffff",
         "gradient_background": "",
         "section_background": "",
-        "padding_top": 24,
-        "padding_bottom": 36
+        "padding_top": 8,
+        "padding_bottom": 16
       }
     },
     "banner": {
@@ -171,12 +180,12 @@
         "enable_quick_view": false,
         "enable_color_swatches": true,
         "enable_countdown": true,
-        "padding_top": 36,
-        "padding_bottom": 36,
+        "padding_top": 16,
+        "padding_bottom": 8,
         "enable_promo_strip": true,
         "promo_badge_text": "20%",
         "promo_heading": "off today — and every future delivery.",
-        "promo_body": "<p>Subscribe to save 20% at checkout and ALL your future orders with your active subscription – zero commitment.<\/p>",
+        "promo_body": "<p>Subscribe to save 20% at checkout and ALL your future orders with your active subscription – zero commitment.</p>",
         "promo_bg": "#fafafa",
         "promo_border": "#a5cf5b",
         "promo_badge_bg": "#cfea67",
@@ -202,7 +211,7 @@
           "type": "collapsible_row",
           "settings": {
             "heading": "Collapsible row",
-            "row_content": "<p>Use collapsible tabs for more detailed information that will help customers make a purchasing decision.<\/p><p>Ex: Shipping and return policies, size guides, and other common questions.<\/p>",
+            "row_content": "<p>Use collapsible tabs for more detailed information that will help customers make a purchasing decision.</p><p>Ex: Shipping and return policies, size guides, and other common questions.</p>",
             "page": ""
           }
         },
@@ -210,7 +219,7 @@
           "type": "collapsible_row",
           "settings": {
             "heading": "Collapsible row",
-            "row_content": "<p>Use collapsible tabs for more detailed information that will help customers make a purchasing decision.<\/p><p>Ex: Shipping and return policies, size guides, and other common questions.<\/p>",
+            "row_content": "<p>Use collapsible tabs for more detailed information that will help customers make a purchasing decision.</p><p>Ex: Shipping and return policies, size guides, and other common questions.</p>",
             "page": ""
           }
         },
@@ -218,7 +227,7 @@
           "type": "collapsible_row",
           "settings": {
             "heading": "Collapsible row",
-            "row_content": "<p>Use collapsible tabs for more detailed information that will help customers make a purchasing decision.<\/p><p>Ex: Shipping and return policies, size guides, and other common questions.<\/p>",
+            "row_content": "<p>Use collapsible tabs for more detailed information that will help customers make a purchasing decision.</p><p>Ex: Shipping and return policies, size guides, and other common questions.</p>",
             "page": ""
           }
         },
@@ -226,7 +235,7 @@
           "type": "collapsible_row",
           "settings": {
             "heading": "Collapsible row",
-            "row_content": "<p>Use collapsible tabs for more detailed information that will help customers make a purchasing decision.<\/p><p>Ex: Shipping and return policies, size guides, and other common questions.<\/p>",
+            "row_content": "<p>Use collapsible tabs for more detailed information that will help customers make a purchasing decision.</p><p>Ex: Shipping and return policies, size guides, and other common questions.</p>",
             "page": ""
           }
         }
@@ -259,7 +268,7 @@
           "settings": {
             "title": "Column",
             "title_size": "h3",
-            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.<\/p>",
+            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
             "button_label": "",
             "button_link": "",
             "button_style_secondary": false,
@@ -268,7 +277,7 @@
             "heading-right-collapsible": "",
             "text-right-collapsible": "",
             "collapsible_row_heading": "Collapsible row",
-            "collapsible-row-content": "<p>Use collapsible tabs for more detailed information that will help customers make a purchasing decision.<br\/><br\/>Ex: Shipping and return policies, size guides, and other common questions.<\/p>",
+            "collapsible-row-content": "<p>Use collapsible tabs for more detailed information that will help customers make a purchasing decision.<br/><br/>Ex: Shipping and return policies, size guides, and other common questions.</p>",
             "collapsible-bg-color": "#ffffff"
           }
         },
@@ -277,7 +286,7 @@
           "settings": {
             "title": "Column",
             "title_size": "h3",
-            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.<\/p>",
+            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
             "button_label": "",
             "button_link": "",
             "button_style_secondary": false,
@@ -286,7 +295,7 @@
             "heading-right-collapsible": "",
             "text-right-collapsible": "",
             "collapsible_row_heading": "Collapsible row",
-            "collapsible-row-content": "<p>Use collapsible tabs for more detailed information that will help customers make a purchasing decision.<br\/><br\/>Ex: Shipping and return policies, size guides, and other common questions.<\/p>",
+            "collapsible-row-content": "<p>Use collapsible tabs for more detailed information that will help customers make a purchasing decision.<br/><br/>Ex: Shipping and return policies, size guides, and other common questions.</p>",
             "collapsible-bg-color": "#ffffff"
           }
         },
@@ -295,7 +304,7 @@
           "settings": {
             "title": "Column",
             "title_size": "h3",
-            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.<\/p>",
+            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
             "button_label": "",
             "button_link": "",
             "button_style_secondary": false,
@@ -304,7 +313,7 @@
             "heading-right-collapsible": "",
             "text-right-collapsible": "",
             "collapsible_row_heading": "Collapsible row",
-            "collapsible-row-content": "<p>Use collapsible tabs for more detailed information that will help customers make a purchasing decision.<br\/><br\/>Ex: Shipping and return policies, size guides, and other common questions.<\/p>",
+            "collapsible-row-content": "<p>Use collapsible tabs for more detailed information that will help customers make a purchasing decision.<br/><br/>Ex: Shipping and return policies, size guides, and other common questions.</p>",
             "collapsible-bg-color": "#ffffff"
           }
         }
