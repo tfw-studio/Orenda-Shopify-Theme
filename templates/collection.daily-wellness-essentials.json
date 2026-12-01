@@ -1,3 +1,12 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "sections": {
     "6bf299cc-deb9-45c5-b7df-cce5b7952295": {
@@ -16,7 +25,7 @@
           "type": "text",
           "disabled": true,
           "settings": {
-            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.<\/p>",
+            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
             "text_size": "typeset2",
             "secondary_color": false
           }
@@ -38,7 +47,7 @@
         "template--14869665153105__6bf299cc-deb9-45c5-b7df-cce5b7952295-168738289833ed6d60-2"
       ],
       "settings": {
-        "image": "shopify:\/\/shop_images\/person-sits-cross-legged-in-a-meditation-pose.jpg",
+        "image": "shopify://shop_images/person-sits-cross-legged-in-a-meditation-pose.jpg",
         "image_position": "bottom center",
         "text_box_position": "top-center",
         "text_alignment": "center",
@@ -55,8 +64,8 @@
         "colors_text": "#ffffff",
         "colors_overlay": "#000000",
         "colors_overlay_opacity": 0,
-        "padding_top": 36,
-        "padding_bottom": 36
+        "padding_top": 16,
+        "padding_bottom": 8
       }
     },
     "b6f4bc34-e3af-4621-8266-45cb00992b11": {
@@ -73,7 +82,7 @@
         "template--14869665153105__b6f4bc34-e3af-4621-8266-45cb00992b11-1687383196f5540d12-1": {
           "type": "text",
           "settings": {
-            "text": "<p>Most supplements work best when they become part of a daily routine, not taken reactively when something feels off, but consistently, as a foundation that supports how the body functions over time.<\/p><p>The products in this collection address the systems that benefit most from that daily consistency — gut health, immune coordination, daily detoxification, pituitary function, healthy aging, muscle strength, cognitive clarity, and foundational nutrition. Each one was selected because the difference it makes is cumulative, built through daily use rather than a single dose.*<\/p><p>The difference these products make is felt over weeks and months, and because each person is unique, that timeline looks different for everyone. Some notice changes within a few weeks. For others, it may take a month, two, or three before the shift becomes clear. That's not a limitation. That's how genuine daily support for the body's natural systems actually works, and why consistency matters more than any single day of use.<\/p>",
+            "text": "<p>Most supplements work best when they become part of a daily routine, not taken reactively when something feels off, but consistently, as a foundation that supports how the body functions over time.</p><p>The products in this collection address the systems that benefit most from that daily consistency — gut health, immune coordination, daily detoxification, pituitary function, healthy aging, muscle strength, cognitive clarity, and foundational nutrition. Each one was selected because the difference it makes is cumulative, built through daily use rather than a single dose.*</p><p>The difference these products make is felt over weeks and months, and because each person is unique, that timeline looks different for everyone. Some notice changes within a few weeks. For others, it may take a month, two, or three before the shift becomes clear. That's not a limitation. That's how genuine daily support for the body's natural systems actually works, and why consistency matters more than any single day of use.</p>",
             "text_size": "typeset2",
             "secondary_color": false
           }
@@ -108,8 +117,8 @@
         "colors_background": "#ffffff",
         "gradient_background": "",
         "section_background": "",
-        "padding_top": 24,
-        "padding_bottom": 36
+        "padding_top": 8,
+        "padding_bottom": 24
       }
     },
     "banner": {
@@ -171,12 +180,12 @@
         "enable_quick_view": false,
         "enable_color_swatches": true,
         "enable_countdown": true,
-        "padding_top": 24,
-        "padding_bottom": 24,
+        "padding_top": 8,
+        "padding_bottom": 16,
         "enable_promo_strip": true,
         "promo_badge_text": "20%",
         "promo_heading": "off today — and every future delivery.",
-        "promo_body": "<p>Subscribe to save 20% at checkout and ALL your future orders with your active subscription – zero commitment.<\/p>",
+        "promo_body": "<p>Subscribe to save 20% at checkout and ALL your future orders with your active subscription – zero commitment.</p>",
         "promo_bg": "#fafafa",
         "promo_border": "#a5cf5b",
         "promo_badge_bg": "#cfea67",
