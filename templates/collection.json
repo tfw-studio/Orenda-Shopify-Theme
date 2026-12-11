@@ -1,3 +1,12 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "sections": {
     "banner": {
@@ -40,7 +49,7 @@
         "rows_per_page": 5,
         "columns_mobile": "2",
         "pagination": "paginated",
-        "enable_sticky_facet": true,
+        "enable_sticky_facet": false,
         "enable_sorting": false,
         "enable_viewing": false,
         "enable_filtering": false,
@@ -63,7 +72,7 @@
         "enable_promo_strip": true,
         "promo_badge_text": "20% off",
         "promo_heading": "Subscribe and save — on this order and every one after. Cancel anytime.",
-        "promo_body": "<p> <\/p>",
+        "promo_body": "<p>&nbsp;</p>",
         "promo_bg": "#fafafa",
         "promo_border": "#a5cf5b",
         "promo_badge_bg": "#cfea67",
@@ -115,7 +124,7 @@
           "settings": {
             "title": "Site-wide promotion",
             "title_size": "h2",
-            "text": "<p>Use this section to promote content throughout every page of your site. Add images for further impact.<\/p>",
+            "text": "<p>Use this section to promote content throughout every page of your site. Add images for further impact.</p>",
             "button_label": "Button label",
             "button_link": "",
             "button_style_secondary": false,
@@ -124,7 +133,7 @@
             "heading-right-collapsible": "",
             "text-right-collapsible": "",
             "collapsible_row_heading": "Collapsible row",
-            "collapsible-row-content": "<p>Use collapsible tabs for more detailed information that will help customers make a purchasing decision.<br\/><br\/>Ex: Shipping and return policies, size guides, and other common questions.<\/p>",
+            "collapsible-row-content": "<p>Use collapsible tabs for more detailed information that will help customers make a purchasing decision.<br/><br/>Ex: Shipping and return policies, size guides, and other common questions.</p>",
             "collapsible-bg-color": "#ffffff"
           }
         },
@@ -133,7 +142,7 @@
           "settings": {
             "title": "Site-wide promotion",
             "title_size": "h2",
-            "text": "<p>Use this section to promote content throughout every page of your site. Add images for further impact.<\/p>",
+            "text": "<p>Use this section to promote content throughout every page of your site. Add images for further impact.</p>",
             "button_label": "Button label",
             "button_link": "",
             "button_style_secondary": false,
@@ -142,7 +151,7 @@
             "heading-right-collapsible": "",
             "text-right-collapsible": "",
             "collapsible_row_heading": "Collapsible row",
-            "collapsible-row-content": "<p>Use collapsible tabs for more detailed information that will help customers make a purchasing decision.<br\/><br\/>Ex: Shipping and return policies, size guides, and other common questions.<\/p>",
+            "collapsible-row-content": "<p>Use collapsible tabs for more detailed information that will help customers make a purchasing decision.<br/><br/>Ex: Shipping and return policies, size guides, and other common questions.</p>",
             "collapsible-bg-color": "#ffffff"
           }
         }
