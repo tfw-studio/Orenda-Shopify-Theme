@@ -182,7 +182,7 @@
         "rows_per_page": 5,
         "columns_mobile": "2",
         "pagination": "paginated",
-        "enable_sticky_facet": true,
+        "enable_sticky_facet": false,
         "enable_sorting": false,
         "enable_viewing": false,
         "enable_filtering": true,
