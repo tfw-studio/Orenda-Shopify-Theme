@@ -39,7 +39,7 @@
           "type": "countdown",
           "disabled": true,
           "settings": {
-            "heading": "BOGO ends at 11:59 p.m. on Wednesday, September 30th",
+            "heading": "BOGO ends at 11:59 p.m. on Sunday, January 10th",
             "number_size": "small",
             "colors_heading": "#9c4308",
             "colors_text": "#fafafa",
