@@ -144,6 +144,7 @@
       "blocks": {
         "heading_DP3czV": {
           "type": "heading",
+          "disabled": true,
           "settings": {
             "heading": "EXTENDED - BOGO OFFER",
             "heading_size": "h2",
@@ -170,7 +171,7 @@
         "countdown_LC3kFK": {
           "type": "countdown",
           "settings": {
-            "date": "1/12/2026",
+            "date": "1/10/2027",
             "number_size": "medium",
             "message": "<h3><strong>SORRY BOGO HAS NOW ENDED</strong></h3>",
             "message_size": "typeset2"
