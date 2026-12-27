@@ -180,7 +180,7 @@
         "button_iJwVUe": {
           "type": "button",
           "settings": {
-            "button_label": "SHOP BOGO",
+            "button_label": "Get the BOGO",
             "button_link": "shopify://products/orenda-10-day-detox-cleanse",
             "button_size": "medium",
             "button_style_secondary": false
@@ -194,7 +194,6 @@
         "countdown_LC3kFK",
         "button_iJwVUe"
       ],
-      "disabled": true,
       "settings": {
         "image": "shopify://shop_images/BOGO_2025_940x788_V2_NewBurn_NBG.png",
         "image_position": "center center",
