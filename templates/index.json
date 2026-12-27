@@ -216,8 +216,8 @@
         "colors_text": "#ffffff",
         "colors_background": "#b31b00",
         "gradient_background": "",
-        "padding_top": 12,
-        "padding_bottom": 12
+        "padding_top": 0,
+        "padding_bottom": 0
       }
     },
     "bdb5b64a-820d-4f03-955e-85ead8691dd5": {
