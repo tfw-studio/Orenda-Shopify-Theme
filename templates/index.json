@@ -173,7 +173,7 @@
         "countdown_LC3kFK": {
           "type": "countdown",
           "settings": {
-            "date": "1/10/2027",
+            "date": "1/11/2027",
             "number_size": "medium",
             "message": "<h3><strong>SORRY BOGO HAS NOW ENDED</strong></h3>",
             "message_size": "typeset2"
