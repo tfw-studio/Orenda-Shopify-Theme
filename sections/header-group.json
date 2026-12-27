@@ -28,7 +28,7 @@
           "type": "announcement",
           "settings": {
             "text": "❄️ Limited-Time Offer❄️  BOGO on Orenda 10-day Detox Cleanse | Get Now",
-            "text_on_mobile": "Limited Time Offer - BOGO on Orenda 10-Day Detox Cleanse",
+            "text_on_mobile": "",
             "text_size": 16,
             "link": "shopify://products/orenda-10-day-detox-cleanse"
           }
