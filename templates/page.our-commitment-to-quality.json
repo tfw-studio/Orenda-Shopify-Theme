@@ -1,3 +1,12 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "sections": {
     "image-banner": {
@@ -25,7 +34,7 @@
         "text"
       ],
       "settings": {
-        "image_2": "shopify:\/\/shop_images\/partner-3.jpg",
+        "image_2": "shopify://shop_images/partner-3.jpg",
         "image_position": "center center",
         "text_box_position": "bottom-left",
         "text_alignment": "left",
@@ -61,7 +70,7 @@
         "text": {
           "type": "text",
           "settings": {
-            "text": "<p><em>Knowing what's in your supplements shouldn't require a leap of faith. At Orenda, we think you deserve better than that, so we built a quality process that doesn't stop until we're certain.<\/em><\/p><p><em>Every Orenda product is manufactured in GMP-compliant facilities right here in the United States. Good Manufacturing Practices aren't a minimum standard we meet; they're the foundation on which everything else is built. Our facilities comply fully with the FDA's stringent standards for dietary and nutritional supplement manufacturing, with multiple quality checkpoints at every stage from raw materials to finished product. Every ingredient is tested for identity, purity, and potency before it ever becomes part of what you're taking.<\/em><\/p><p><em>But we don't stop there.<\/em><\/p><p><em>Beyond the analytical and certificate-of-analysis testing already conducted by our suppliers and manufacturers, every finished Orenda product is sent to an independent, third-party laboratory for confirmation — one that is FDA-certified and ISO\/IEC 17025-accredited. We do this because our manufacturers' word, good as it is, isn't enough for us. We verify.<\/em><\/p><p><em>When the science points to a patented ingredient as the right choice for a specific product, because the research is stronger, the bioavailability is better, or the results are more consistent, that's what we use. Those decisions are made carefully, in consultation with our formulators and the health professionals who work alongside us and use these products themselves. Patented ingredients represent independent investment in development, testing, and validation that generic alternatives don't always carry. We don't choose them lightly. We choose them when they're genuinely a better option, and when that choice can be reflected in a product that remains accessible to the people who need it.<\/em><\/p><p><em>The vendors and ingredient suppliers we work with are held to the same standard. Every one of them is registered, licensed, and certified by outside agencies that independently verify their compliance with industry guidelines, government regulations, and quality assurance practices. We don't do business with vendors who can't meet that bar.<\/em><\/p>",
+            "text": "<p><em>Knowing what's in your supplements shouldn't require a leap of faith. At Orenda, we think you deserve better, so we built a quality process that doesn't stop until we're certain.</em></p><p><em>Every Orenda product is manufactured right here in the United States with U.S. and globally sourced ingredients, in a GMP-compliant facility certified by NSF or through the Safe Quality Food (SQF) program. Good Manufacturing Practices aren't a minimum standard we meet; they're the foundation on which everything else is built. Our facilities comply fully with the FDA's stringent standards for dietary and nutritional supplement manufacturing, with multiple quality checkpoints at every stage from raw materials to finished product. Every ingredient is tested for identity, purity, and potency before it ever becomes part of what you're taking.</em></p><p><em>But we don't stop there.</em></p><p><em>Beyond the analytical and certificate-of-analysis testing already conducted by our suppliers and manufacturers, every finished Orenda product is sent to an independent, third-party laboratory for confirmation — one that is FDA-certified and ISO/IEC 17025-accredited. We do this because our manufacturers' word, good as it is, isn't enough for us. We verify.</em></p><p><em>When the science points to a patented ingredient as the right choice for a specific product, because the research is stronger, the bioavailability is better, or the results are more consistent, that's what we use. Those decisions are made carefully, in consultation with our formulators and the health professionals who work alongside us and use these products themselves. Patented ingredients represent independent investment in development, testing, and validation that generic alternatives don't always carry. We don't choose them lightly. We choose them when they're genuinely a better option, and when that choice can be reflected in a product that remains accessible to the people who need it.</em></p><p><em>The vendors and ingredient suppliers we work with are held to the same standard. Every one of them is registered, licensed, and certified by outside agencies that independently verify their compliance with industry guidelines, government regulations, and quality assurance practices. We don't do business with vendors who can't meet that bar.</em></p>",
             "text_size": "typeset2",
             "secondary_color": false
           }
@@ -95,7 +104,7 @@
           "type": "image",
           "disabled": true,
           "settings": {
-            "image": "shopify:\/\/shop_images\/partner-3.jpg",
+            "image": "shopify://shop_images/partner-3.jpg",
             "image_position": "center center",
             "subheading": "",
             "subheading_size": "h5",
@@ -108,7 +117,7 @@
         "template--14846180622417__4dcbdf12-d323-4843-9d31-512150525c80-1685037180eb33291a-1": {
           "type": "image",
           "settings": {
-            "image": "shopify:\/\/shop_images\/Bowl_Veggies_held_iStock-1389453614-modified-c51428d7-2a65-4509-a9df-1b2bfcfe2a2f.jpg",
+            "image": "shopify://shop_images/Bowl_Veggies_held_iStock-1389453614-modified-c51428d7-2a65-4509-a9df-1b2bfcfe2a2f.jpg",
             "image_position": "center center",
             "subheading": "",
             "subheading_size": "h5",
@@ -175,7 +184,7 @@
         "03a4c3ad-f533-4db3-8281-96386dc8e164": {
           "type": "text",
           "settings": {
-            "text": "<p><em>Our ingredients are sourced from around the world, selected for quality and efficacy above all else. In all cases where the highest quality ingredients are available in certified form, that's what we use. Our ingredient sources are predominantly non-GMO, and we're actively working to close that gap to 100%. You'll find the non-GMO designation on product labels where it applies, and we'll keep updating those labels as we get there.<\/em><\/p><p><em>Our formulas are developed based on established ingredient research using premium, active ingredients. We'd rather point you to the science directly than ask you to take our word for it. <\/em><a href=\"https:\/\/pubmed.ncbi.nlm.nih.gov\/\" target=\"_blank\" title=\"https:\/\/pubmed.ncbi.nlm.nih.gov\/\"><em>PubMed<\/em><\/a><em> is the most reliable resource we know for the latest research on supplement ingredients, and we're confident in what you'll find there about what goes into Orenda products.<\/em><\/p><p><em>You should know exactly what you're putting in your body. We built our entire quality process around making sure you can.<\/em><\/p>",
+            "text": "<p><em>Our ingredients are sourced from around the world, selected for quality and efficacy above all else. In all cases where the highest quality ingredients are available in certified form, that's what we use. Our ingredient sources are predominantly non-GMO, and we're actively working to close that gap to 100%. You'll find the non-GMO designation on product labels where it applies, and we'll keep updating those labels as we get there.</em></p><p><em>Our formulas are developed based on established ingredient research using premium, active ingredients. We'd rather point you to the science directly than ask you to take our word for it. </em><a href=\"https://pubmed.ncbi.nlm.nih.gov/\" target=\"_blank\" title=\"https://pubmed.ncbi.nlm.nih.gov/\"><em>PubMed</em></a><em> is the most reliable resource we know for the latest research on supplement ingredients, and we're confident in what you'll find there about what goes into Orenda products.</em></p><p><em>You should know exactly what you're putting in your body. We built our entire quality process around making sure you can.</em></p>",
             "text_size": "typeset2",
             "secondary_color": false
           }
@@ -208,21 +217,21 @@
         "template--14846180622417__6602b93d-dcdf-4c0e-8b02-18d01a3eb762-168503513207bd4605-0": {
           "type": "logo",
           "settings": {
-            "image": "shopify:\/\/shop_images\/G094_web_icons_gmp.svg",
+            "image": "shopify://shop_images/G094_web_icons_gmp.svg",
             "link": ""
           }
         },
         "template--14846180622417__6602b93d-dcdf-4c0e-8b02-18d01a3eb762-168503513207bd4605-1": {
           "type": "logo",
           "settings": {
-            "image": "shopify:\/\/shop_images\/G094_web_icons_lab_tested.svg",
+            "image": "shopify://shop_images/G094_web_icons_lab_tested.svg",
             "link": ""
           }
         },
         "template--14846180622417__6602b93d-dcdf-4c0e-8b02-18d01a3eb762-168503513207bd4605-2": {
           "type": "logo",
           "settings": {
-            "image": "shopify:\/\/shop_images\/G094_web_icons_gmo_1e22b835-7159-46cd-b323-f07e612490cf.svg",
+            "image": "shopify://shop_images/G094_web_icons_gmo_1e22b835-7159-46cd-b323-f07e612490cf.svg",
             "link": ""
           }
         }
@@ -260,7 +269,7 @@
         "text": {
           "type": "text",
           "settings": {
-            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.<\/p>",
+            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
             "text_size": "typeset2",
             "secondary_color": true
           }
@@ -307,7 +316,7 @@
         "text": {
           "type": "text",
           "settings": {
-            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.<\/p>",
+            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
             "text_size": "typeset2",
             "secondary_color": false
           }
