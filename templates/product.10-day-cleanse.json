@@ -40,7 +40,7 @@
           "settings": {
             "heading": "BOGO ends at 11:59 p.m. on Sunday, January 10th",
             "number_size": "small",
-            "colors_heading": "#DA3F3F",
+            "colors_heading": "#da3f3f",
             "colors_text": "#fafafa",
             "colors_background": "#da3f3f"
           }
@@ -320,6 +320,14 @@
     "collapsible-content": {
       "type": "collapsible-content",
       "blocks": {
+        "collapsible_row_UCNKqQ": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "NOTICE: For California and New York Residents",
+            "row_content": "<p>New York and California law prohibit the sale of this product to individuals under the age of eighteen. Read our Age Verification Policy.</p>",
+            "page": ""
+          }
+        },
         "cb9a3374-ca2a-4224-93cc-49c1e517bc6d": {
           "type": "collapsible_row",
           "settings": {
@@ -459,6 +467,7 @@
         }
       },
       "block_order": [
+        "collapsible_row_UCNKqQ",
         "cb9a3374-ca2a-4224-93cc-49c1e517bc6d",
         "b6711c40-be63-4b77-959a-6be2b067d8a4",
         "fa8ce6d5-8a53-441f-a72f-6b69b2066949",
