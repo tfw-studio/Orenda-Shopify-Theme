@@ -313,14 +313,6 @@
     "collapsible_content_4CVALP": {
       "type": "collapsible-content",
       "blocks": {
-        "collapsible_row_m3qrzA": {
-          "type": "collapsible_row",
-          "settings": {
-            "heading": "NOTICE: For California and New York Residents",
-            "row_content": "<p>New York and California law prohibit the sale of this product to individuals under the age of eighteen. Read our Age Verification Policy.</p>",
-            "page": ""
-          }
-        },
         "collapsible_row_wJc9QE": {
           "type": "collapsible_row",
           "settings": {
@@ -458,10 +450,17 @@
             "row_content": "<p>Use this <a href=\"https://cdn.shopify.com/s/files/1/0100/9549/3201/files/Orenda-10day-Detox-Cleanse-Shopping-List_G090.pdf?v=1725548409\" target=\"_blank\" title=\"https://cdn.shopify.com/s/files/1/0100/9549/3201/files/Orenda-10day-Detox-Cleanse-Shopping-List_G090.pdf?v=1725548409\">suggested shopping list</a> to get off to a quick start. Spices are OK, but watch the sugar content in combination spices (i.e., garlic pepper). If you are grilling or stir-frying your veggies, only 1 T (Tablespoon) of healthy oil (i.e. extra virgin olive oil) daily is recommended.</p><p>View & Save: <a href=\"https://cdn.shopify.com/s/files/1/0100/9549/3201/files/Orenda-10day-Detox-Cleanse-Shopping-List_G090.pdf?v=1725548409\" target=\"_blank\" title=\"https://cdn.shopify.com/s/files/1/0100/9549/3201/files/Orenda-10day-Detox-Cleanse-Shopping-List_G090.pdf?v=1725548409\">10-Day Cleanse Shopping List</a></p>",
             "page": ""
           }
+        },
+        "collapsible_row_m3qrzA": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "NOTICE: For California and New York Residents",
+            "row_content": "<p>New York and California law prohibit the sale of this product to individuals under the age of eighteen. Read our Age Verification Policy.</p>",
+            "page": ""
+          }
         }
       },
       "block_order": [
-        "collapsible_row_m3qrzA",
         "collapsible_row_wJc9QE",
         "collapsible_row_zQXTfq",
         "collapsible_row_PwK83j",
@@ -478,7 +477,8 @@
         "collapsible_row_kFfyUK",
         "collapsible_row_CiKiLm",
         "collapsible_video_JT4qBe",
-        "collapsible_row_PAdU8Q"
+        "collapsible_row_PAdU8Q",
+        "collapsible_row_m3qrzA"
       ],
       "settings": {
         "open_first_collapsible_row": false,
