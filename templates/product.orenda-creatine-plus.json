@@ -347,6 +347,14 @@
     "collapsible-content": {
       "type": "collapsible-content",
       "blocks": {
+        "collapsible_row_RKP4bL": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "NOTICE: For California and New York Residents",
+            "row_content": "<p>New York and California law prohibit the sale of this product to individuals under the age of eighteen. Read our Age Verification Policy.</p>",
+            "page": ""
+          }
+        },
         "collapsible_row_UnG8Nx": {
           "type": "collapsible_row",
           "settings": {
@@ -479,6 +487,7 @@
         }
       },
       "block_order": [
+        "collapsible_row_RKP4bL",
         "collapsible_row_UnG8Nx",
         "collapsible_row_aHAaPb",
         "collapsible_row_nVHfim",
