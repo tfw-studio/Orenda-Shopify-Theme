@@ -347,14 +347,6 @@
     "collapsible-content": {
       "type": "collapsible-content",
       "blocks": {
-        "collapsible_row_RKP4bL": {
-          "type": "collapsible_row",
-          "settings": {
-            "heading": "NOTICE: For California and New York Residents",
-            "row_content": "<p>New York and California law prohibit the sale of this product to individuals under the age of eighteen. Read our Age Verification Policy.</p>",
-            "page": ""
-          }
-        },
         "collapsible_row_UnG8Nx": {
           "type": "collapsible_row",
           "settings": {
@@ -484,10 +476,17 @@
             "youtube_src": "",
             "vimeo_src": "https://player.vimeo.com/video/1146026804?badge=0&autopause=0&player_id=0&app_id=58479"
           }
+        },
+        "collapsible_row_RKP4bL": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "NOTICE: For California and New York Residents",
+            "row_content": "<p>New York and California law prohibit the sale of this product to individuals under the age of eighteen. Read our Age Verification Policy.</p>",
+            "page": ""
+          }
         }
       },
       "block_order": [
-        "collapsible_row_RKP4bL",
         "collapsible_row_UnG8Nx",
         "collapsible_row_aHAaPb",
         "collapsible_row_nVHfim",
@@ -503,7 +502,8 @@
         "collapsible_row_4Fchq9",
         "collapsible_row_JGnCHj",
         "collapsible_row_BWB7iN",
-        "collapsible_video_gKBgz9"
+        "collapsible_video_gKBgz9",
+        "collapsible_row_RKP4bL"
       ],
       "settings": {
         "open_first_collapsible_row": false,
