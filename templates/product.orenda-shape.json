@@ -366,6 +366,14 @@
             "row_content": "<p>Orenda Shape® was formulated with careful attention to safety. That said, if you are currently under medical care or taking any medications, we recommend consulting with your healthcare provider before adding any new supplement to your routine. Your healthcare provider understands your full health picture and is the right person to make that call with you.</p>",
             "page": ""
           }
+        },
+        "collapsible_row_mkMMRg": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "NOTICE: For California and New York Residents",
+            "row_content": "<p>New York and California law prohibit the sale of this product to individuals under the age of eighteen. Read our Age Verification Policy.</p>",
+            "page": ""
+          }
         }
       },
       "block_order": [
@@ -374,7 +382,8 @@
         "a6a2727e-fdb3-47a9-be7d-785dc3325976",
         "collapsible_row_fKKcKf",
         "collapsible_row_NJfmMr",
-        "collapsible_row_VLpnb7"
+        "collapsible_row_VLpnb7",
+        "collapsible_row_mkMMRg"
       ],
       "settings": {
         "open_first_collapsible_row": false,
