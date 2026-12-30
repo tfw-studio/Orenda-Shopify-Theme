@@ -371,7 +371,7 @@
           "type": "collapsible_row",
           "settings": {
             "heading": "NOTICE: For California and New York Residents",
-            "row_content": "<p>New York and California law prohibit the sale of this product to individuals under the age of eighteen. Read our Age Verification Policy.</p>",
+            "row_content": "<p>New York and California law prohibit the sale of this product to individuals under the age of eighteen. Read our <a href=\"https://cdn.shopify.com/s/files/1/0100/9549/3201/files/Age_Verification_Policy_2027_Vr_1.0.pdf?v=1798649911\" target=\"_blank\" title=\"https://cdn.shopify.com/s/files/1/0100/9549/3201/files/Age_Verification_Policy_2027_Vr_1.0.pdf?v=1798649911\">Age Verification Policy.</a></p>",
             "page": ""
           }
         }
