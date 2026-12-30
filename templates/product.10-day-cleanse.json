@@ -320,14 +320,6 @@
     "collapsible-content": {
       "type": "collapsible-content",
       "blocks": {
-        "collapsible_row_UCNKqQ": {
-          "type": "collapsible_row",
-          "settings": {
-            "heading": "NOTICE: For California and New York Residents",
-            "row_content": "<p>New York and California law prohibit the sale of this product to individuals under the age of eighteen. Read our Age Verification Policy.</p>",
-            "page": ""
-          }
-        },
         "cb9a3374-ca2a-4224-93cc-49c1e517bc6d": {
           "type": "collapsible_row",
           "settings": {
@@ -464,10 +456,17 @@
             "row_content": "<p>Use this <a href=\"https://cdn.shopify.com/s/files/1/0100/9549/3201/files/Orenda-10day-Detox-Cleanse-Shopping-List_G090.pdf?v=1725548409\" target=\"_blank\" title=\"https://cdn.shopify.com/s/files/1/0100/9549/3201/files/Orenda-10day-Detox-Cleanse-Shopping-List_G090.pdf?v=1725548409\">suggested shopping list</a> to get off to a quick start. Spices are OK, but watch the sugar content in combination spices (i.e., garlic pepper). If you are grilling or stir-frying your veggies, only 1 T (Tablespoon) of healthy oil (i.e. extra virgin olive oil) daily is recommended.</p><p>View & Save: <a href=\"https://cdn.shopify.com/s/files/1/0100/9549/3201/files/Orenda-10day-Detox-Cleanse-Shopping-List_G090.pdf?v=1725548409\" target=\"_blank\" title=\"https://cdn.shopify.com/s/files/1/0100/9549/3201/files/Orenda-10day-Detox-Cleanse-Shopping-List_G090.pdf?v=1725548409\">10-Day Cleanse Shopping List</a></p>",
             "page": ""
           }
+        },
+        "collapsible_row_UCNKqQ": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "NOTICE: For California and New York Residents",
+            "row_content": "<p>New York and California law prohibit the sale of this product to individuals under the age of eighteen. Read our Age Verification Policy.</p>",
+            "page": ""
+          }
         }
       },
       "block_order": [
-        "collapsible_row_UCNKqQ",
         "cb9a3374-ca2a-4224-93cc-49c1e517bc6d",
         "b6711c40-be63-4b77-959a-6be2b067d8a4",
         "fa8ce6d5-8a53-441f-a72f-6b69b2066949",
@@ -484,7 +483,8 @@
         "collapsible_row_8rFwrd",
         "question-3",
         "820aa0f1-ce2b-4174-afbc-19cb0726d8a8",
-        "92701fc9-f4ef-4103-87f6-3ec05acfa82e"
+        "92701fc9-f4ef-4103-87f6-3ec05acfa82e",
+        "collapsible_row_UCNKqQ"
       ],
       "settings": {
         "open_first_collapsible_row": false,
