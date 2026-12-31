@@ -308,6 +308,7 @@
       "blocks": {
         "collapsible_row_HtpjwN": {
           "type": "collapsible_row",
+          "disabled": true,
           "settings": {
             "heading": "Benefits of Berberine",
             "row_content": "<p>Berberine HCl, a well-researched, potent plant extract known for its extensive health benefits. Berberine helps activate AMPK, an enzyme in your cells that acts like a metabolic switch [<a href=\"https://pubmed.ncbi.nlm.nih.gov/12812656/\" target=\"_blank\" title=\"https://pubmed.ncbi.nlm.nih.gov/12812656/\">1</a>, <a href=\"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7795930/\" target=\"_blank\" title=\"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7795930/\">2</a>, <a href=\"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8698496/\" target=\"_blank\" title=\"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8698496/\">3</a>].* When AMPK is turned on, it can help your body manage blood sugar levels <a href=\"https://www.nature.com/articles/ncomms6493\" target=\"_blank\" title=\"https://www.nature.com/articles/ncomms6493\">[4]</a>.*</p>",
@@ -316,6 +317,7 @@
         },
         "question-1": {
           "type": "collapsible_row",
+          "disabled": true,
           "settings": {
             "heading": "Benefits of Green Coffee Extract",
             "row_content": "<p>Step into your day with the vibrancy and vitality that comes with our Green Coffee Extract. Elegantly crafted from arabica beans grown at a lofty 5,000 feet, this ingredient is your go-to for a natural, low-caffeine perk-me-up. It's not just a pick-me-up; it's a reliable companion to kick-start your day and support a lively rhythm from sunup to sundown.</p><p>But this isn't your average coffee, folks. Packed with a trove of antioxidants, our Green Coffee Extract goes beyond giving you an energy boost. It gently supports your body's metabolic function and assists in maintaining healthy blood sugar levels.*&nbsp;</p><p>So, whether you're managing a busy schedule or simply looking for that extra 'oomph,' our Green Coffee Extract is ready to step in and lend a hand. Embrace the power of this unique ingredient, elevate your day, and step confidently into a healthier, more vibrant you. Say 'yes' to Orenda Burn® today. After all, it's not just about living your life; it's about loving every minute of it.</p>",
@@ -324,6 +326,7 @@
         },
         "question-0": {
           "type": "collapsible_row",
+          "disabled": true,
           "settings": {
             "heading": "Benefits of African Mango (Irvingia)",
             "row_content": "<p>Get ready because we're heading on an incredible journey straight to the heart of the lush forests of West and Central Africa! Right there grows a magnificent fruit known as Irvingia gabonensis or, as we like to call it, African Mango. This is no ordinary fruit, let me tell you. It's a natural powerhouse packed with benefits, all to give you that extra support on your wellness journey.</p><p>African Mango is like that reliable friend who's always there when you need it. It's a natural dynamo that assists your metabolism, helps keep those midday cravings at bay, and supports you in revealing a healthier, more vibrant you.</p><p>But wait, there's more! This wondrous fruit also aids in supporting healthy glucose metabolism, which means supporting healthy blood sugar levels already in the normal range.*&nbsp;</p><p>But it doesn't stop there. African Mango also steps up as your heart's best friend, supporting cardiovascular health and encouraging you to live a heart-healthy lifestyle.*</p><p>And can we talk about its super antioxidant abilities? This fruit is like your personal bodyguard, protecting your body from oxidative stress and supporting your overall vitality.*</p><p>African Mango isn't just a fruit, it's a gift from nature, full of vitality and ready to transform your wellness journey.</p><p>So, it's time to embrace the wonders of African Mango today and step into a healthier, more vibrant version of yourself!</p>",
