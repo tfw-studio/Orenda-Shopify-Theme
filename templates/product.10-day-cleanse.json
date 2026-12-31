@@ -453,6 +453,7 @@
         },
         "820aa0f1-ce2b-4174-afbc-19cb0726d8a8": {
           "type": "collapsible_video",
+          "disabled": true,
           "settings": {
             "heading": "🎙️ Indepth Dive on Orenda 10-Day Cleanse",
             "description": "🎙️ Indepth Dive on Orenda 10-Day Cleanse with co-Founder George Hall & Nina Golden (22min)",
